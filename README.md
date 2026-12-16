@@ -2,7 +2,7 @@
 
 A Spotify web player interface built with pure **HTML** and **CSS**.
 
-![Screenshot](assets/screenshot.png)
+ 
 
 **Live Demo:** https://rishu-raj-006.github.io/Spotify-Media-player/
 
